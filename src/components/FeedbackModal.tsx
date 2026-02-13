@@ -31,7 +31,7 @@ export default function FeedbackModal({
     <div className="fixed inset-0 z-50">
       <div className="absolute inset-0 bg-black/40" />
       <div className="absolute inset-0 grid place-items-center p-4">
-        <div className={`w-full max-w-lg rounded-2xl bg-white border border-slate-200 shadow-lg p-6 ring-2 ${ringClassName}`}>
+        <div className={`w-full max-w-2xl rounded-2xl bg-white border border-slate-200 shadow-lg p-8 ring-2 ${ringClassName}`}>
           <div>{title}</div>
 
           <div className="mt-4 text-slate-800">{message}</div>

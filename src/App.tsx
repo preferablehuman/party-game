@@ -27,6 +27,35 @@ function correctAnswerText(q: QuizQuestion): string {
     return q.options.find((o) => o.id === q.correctOptionId)?.text ?? q.correctOptionId;
 }
 
+// function buildFeedback(q: QuizQuestion, kind: FeedbackKind) {
+//   if (kind === "skip") {
+//     return {
+//       kind,
+//       title: "Skipped",
+//       message: q.feedbackSkip || DEFAULT_FEEDBACK.skip,
+//       secondary: q.explanation,
+//     };
+//   }
+
+//   if (kind === "correct") {
+//     return {
+//       kind,
+//       title: "Correct",
+//       message: q.feedbackCorrect || DEFAULT_FEEDBACK.correct,
+//       secondary: q.explanation,
+//     };
+//   }
+
+//   // wrong (NO correct answer shown)
+//   return {
+//     kind,
+//     title: "Wrong",
+//     message: q.feedbackWrong || DEFAULT_FEEDBACK.wrong,
+//     secondary: q.explanation,
+//   };
+// }
+
+
 function buildFeedback(q: QuizQuestion, kind: FeedbackKind) {
     if (kind === "skip") {
         return {
@@ -468,16 +497,16 @@ export default function App() {
 }
 
 function Shell({ children }: { children: React.ReactNode }) {
-    return (
-        <div className="min-h-full bg-gradient-to-b from-slate-50 to-white">
-            <div className="mx-auto max-w-2xl px-4 py-10">
-                {children}
-                <div className="mt-8 text-center text-xs text-slate-400">
-                    Built for Vercel • Firestore logging enabled
-                </div>
-            </div>
+  return (
+    <div className="min-h-screen w-full bg-gradient-to-b from-slate-50 to-white flex items-center justify-center p-4">
+      <div className="w-full max-w-2xl">
+        {children}
+        <div className="mt-8 text-center text-xs text-slate-400">
+          Built for Vercel • Firestore logging enabled
         </div>
-    );
+      </div>
+    </div>
+  );
 }
 
 function Card({ children }: { children: React.ReactNode }) {
