@@ -1,0 +1,27 @@
+{
+  "version": "v1",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Which HTTP method is typically used to retrieve data?",
+      "options": [
+        { "id": "a", "text": "GET" },
+        { "id": "b", "text": "POST" },
+        { "id": "c", "text": "PUT" },
+        { "id": "d", "text": "DELETE" }
+      ],
+      "correctOptionId": "a"
+    },
+    {
+      "id": "q2",
+      "prompt": "In Java, which keyword is used to inherit a class?",
+      "options": [
+        { "id": "a", "text": "implements" },
+        { "id": "b", "text": "extends" },
+        { "id": "c", "text": "inherits" },
+        { "id": "d", "text": "super" }
+      ],
+      "correctOptionId": "b"
+    }
+  ]
+}
